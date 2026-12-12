@@ -1,0 +1,12 @@
+# optframework/_kl.py is fetched after installation from an unlicensed upstream and must never be
+# redistributed (THIRD_PARTY_NOTICES.md section A).
+exclude optframework/_kl.py
+# The third-party notices and license texts ship with every sdist (and, through project.license-files
+# in pyproject.toml, with every wheel).
+include THIRD_PARTY_NOTICES.md
+recursive-include licenses *.txt
+# The tests shipped in the sdist need their configuration and the top-level scripts they import;
+# the scripts and requirements files also make the sdist a complete source of the commands.
+include conftest.py pytest.ini
+include run.py hpsearch.py supplementary_runs.py run_anchor.py run_seed_supplement.py run_rho_tuned.py
+include requirements.txt requirements-llm.txt requirements-lock.txt

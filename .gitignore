@@ -1,0 +1,27 @@
+# Datasets, and the output of new runs: data and run outputs are generated, not source. The
+# published run records under results*/ are tracked; new files written there stay untracked
+# unless they are added explicitly.
+data/
+results/
+results_*/
+*.log
+_tmp_results/
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# not distributed (unlicensed upstream); created by `python -m optframework.fetch_kl`
+optframework/_kl.py
+
+# figures written by `python paper/make_figures.py`
+paper/figures/
+
+# build artifacts from `pip install .` / `pip wheel .`
+*.egg-info/
+build/
+dist/
+
+# Default output directory of run.py and hpsearch.py (the committed results are results*/).
+runs/

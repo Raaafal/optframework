@@ -1,0 +1,186 @@
+2026-11-17 03:13:47  === supplementary study 'supplementary' -> ./results_supplementary ===
+2026-11-17 03:13:47  [launch] code src:85c1a1b4ae84; 4 GPU(s) (NVIDIA H100); 32 concurrent runs; 128 CPU threads
+2026-11-17 03:13:52  [preflight] 40 check runs of two epochs (every optimizer on every task, every sharpness method under every optimizer)
+2026-11-17 03:15:18  [preflight] all check runs passed in 86 s
+2026-11-17 03:15:18  [opt_search] 0/2560 complete; running 2560 (32 at a time on GPUs [0, 1, 2, 3])
+2026-11-17 03:31:31  [opt_search] 33/2560 of this pass done (0 failed), 16 min elapsed, about 19.6 h left in this pass
+2026-11-17 03:32:10  [opt_search] 64/2560 of this pass done (0 failed), 17 min elapsed, about 10.4 h left in this pass
+2026-11-17 03:47:23  [opt_search] 105/2560 of this pass done (0 failed), 32 min elapsed, about 11.5 h left in this pass
+2026-11-17 03:48:00  [opt_search] 128/2560 of this pass done (0 failed), 33 min elapsed, about 9.4 h left in this pass
+2026-11-17 04:03:43  [opt_search] 129/2560 of this pass done (0 failed), 48 min elapsed, about 13.6 h left in this pass
+2026-11-17 04:20:47  [opt_search] 161/2560 of this pass done (0 failed), 1.1 h elapsed, about 9.6 h left in this pass
+2026-11-17 04:23:26  [opt_search] 192/2560 of this pass done (0 failed), 1.1 h elapsed, about 6.6 h left in this pass
+2026-11-17 04:38:28  [opt_search] 210/2560 of this pass done (0 failed), 1.4 h elapsed, about 7.3 h left in this pass
+2026-11-17 04:53:30  [opt_search] 228/2560 of this pass done (0 failed), 1.6 h elapsed, about 7.9 h left in this pass
+2026-11-17 04:57:03  [opt_search] 256/2560 of this pass done (0 failed), 1.7 h elapsed, about 7.1 h left in this pass
+2026-11-17 05:12:06  [opt_search] 287/2560 of this pass done (0 failed), 1.9 h elapsed, about 7.2 h left in this pass
+2026-11-17 05:27:09  [opt_search] 311/2560 of this pass done (0 failed), 2.2 h elapsed, about 7.4 h left in this pass
+2026-11-17 05:28:57  [opt_search] 320/2560 of this pass done (0 failed), 2.2 h elapsed, about 7.3 h left in this pass
+2026-11-17 05:41:45  [opt_search] 384/2560 of this pass done (0 failed), 2.4 h elapsed, about 7.3 h left in this pass
+2026-11-17 05:54:20  [opt_search] 448/2560 of this pass done (0 failed), 2.7 h elapsed, about 7.3 h left in this pass
+2026-11-17 06:09:50  [opt_search] 510/2560 of this pass done (0 failed), 2.9 h elapsed, about 7.2 h left in this pass
+2026-11-17 06:09:50  [opt_search] 512/2560 of this pass done (0 failed), 2.9 h elapsed, about 7.2 h left in this pass
+2026-11-17 06:23:38  [opt_search] 576/2560 of this pass done (0 failed), 3.1 h elapsed, about 7.1 h left in this pass
+2026-11-17 06:36:49  [opt_search] 640/2560 of this pass done (0 failed), 3.4 h elapsed, about 7.0 h left in this pass
+2026-11-17 06:48:52  [opt_search] 704/2560 of this pass done (0 failed), 3.6 h elapsed, about 6.9 h left in this pass
+2026-11-17 07:00:47  [opt_search] 768/2560 of this pass done (0 failed), 3.8 h elapsed, about 6.9 h left in this pass
+2026-11-17 07:14:18  [opt_search] 832/2560 of this pass done (0 failed), 4.0 h elapsed, about 6.8 h left in this pass
+2026-11-17 07:27:47  [opt_search] 896/2560 of this pass done (0 failed), 4.2 h elapsed, about 6.7 h left in this pass
+2026-11-17 07:41:15  [opt_search] 960/2560 of this pass done (0 failed), 4.4 h elapsed, about 6.6 h left in this pass
+2026-11-17 07:53:37  [opt_search] 1024/2560 of this pass done (0 failed), 4.6 h elapsed, about 6.5 h left in this pass
+2026-11-17 08:05:02  [opt_search] 1088/2560 of this pass done (0 failed), 4.8 h elapsed, about 6.3 h left in this pass
+2026-11-17 08:24:44  [opt_search] 1121/2560 of this pass done (0 failed), 5.2 h elapsed, about 6.2 h left in this pass
+2026-11-17 08:32:19  [opt_search] 1152/2560 of this pass done (0 failed), 5.3 h elapsed, about 5.9 h left in this pass
+2026-11-17 08:48:18  [opt_search] 1198/2560 of this pass done (0 failed), 5.5 h elapsed, about 5.8 h left in this pass
+2026-11-17 08:51:52  [opt_search] 1216/2560 of this pass done (0 failed), 5.6 h elapsed, about 5.7 h left in this pass
+2026-11-17 09:06:53  [opt_search] 1260/2560 of this pass done (0 failed), 5.9 h elapsed, about 5.6 h left in this pass
+2026-11-17 09:10:09  [opt_search] 1280/2560 of this pass done (0 failed), 5.9 h elapsed, about 5.5 h left in this pass
+2026-11-17 09:22:37  [opt_search] 1344/2560 of this pass done (0 failed), 6.1 h elapsed, about 5.3 h left in this pass
+2026-11-17 09:34:06  [opt_search] 1408/2560 of this pass done (0 failed), 6.3 h elapsed, about 4.9 h left in this pass
+2026-11-17 09:49:14  [opt_search] 1422/2560 of this pass done (0 failed), 6.6 h elapsed, about 4.8 h left in this pass
+2026-11-17 10:04:17  [opt_search] 1445/2560 of this pass done (0 failed), 6.8 h elapsed, about 4.5 h left in this pass
+2026-11-17 10:12:16  [opt_search] 1472/2560 of this pass done (0 failed), 6.9 h elapsed, about 4.1 h left in this pass
+2026-11-17 10:27:48  [opt_search] 1501/2560 of this pass done (0 failed), 7.2 h elapsed, about 4.0 h left in this pass
+2026-11-17 10:44:28  [opt_search] 1533/2560 of this pass done (0 failed), 7.5 h elapsed, about 3.8 h left in this pass
+2026-11-17 10:45:30  [opt_search] 1536/2560 of this pass done (0 failed), 7.5 h elapsed, about 3.8 h left in this pass
+2026-11-17 11:04:40  [opt_search] 1569/2560 of this pass done (0 failed), 7.8 h elapsed, about 3.7 h left in this pass
+2026-11-17 11:10:52  [opt_search] 1600/2560 of this pass done (0 failed), 7.9 h elapsed, about 3.5 h left in this pass
+2026-11-17 11:22:38  [opt_search] 1664/2560 of this pass done (0 failed), 8.1 h elapsed, about 3.3 h left in this pass
+2026-11-17 11:34:01  [opt_search] 1728/2560 of this pass done (0 failed), 8.3 h elapsed, about 3.2 h left in this pass
+2026-11-17 11:49:17  [opt_search] 1773/2560 of this pass done (0 failed), 8.6 h elapsed, about 3.0 h left in this pass
+2026-11-17 11:51:50  [opt_search] 1792/2560 of this pass done (0 failed), 8.6 h elapsed, about 2.8 h left in this pass
+2026-11-17 12:06:20  [opt_search] 1856/2560 of this pass done (0 failed), 8.9 h elapsed, about 2.6 h left in this pass
+2026-11-17 12:19:29  [opt_search] 1920/2560 of this pass done (0 failed), 9.1 h elapsed, about 2.4 h left in this pass
+2026-11-17 12:30:51  [opt_search] 1984/2560 of this pass done (0 failed), 9.3 h elapsed, about 2.3 h left in this pass
+2026-11-17 12:42:24  [opt_search] 2048/2560 of this pass done (0 failed), 9.5 h elapsed, about 2.1 h left in this pass
+2026-11-17 12:55:46  [opt_search] 2112/2560 of this pass done (0 failed), 9.7 h elapsed, about 1.9 h left in this pass
+2026-11-17 13:08:54  [opt_search] 2176/2560 of this pass done (0 failed), 9.9 h elapsed, about 1.7 h left in this pass
+2026-11-17 13:21:59  [opt_search] 2240/2560 of this pass done (0 failed), 10.1 h elapsed, about 1.6 h left in this pass
+2026-11-17 13:32:47  [opt_search] 2304/2560 of this pass done (0 failed), 10.3 h elapsed, about 1.4 h left in this pass
+2026-11-17 13:43:01  [opt_search] 2368/2560 of this pass done (0 failed), 10.5 h elapsed, about 1.2 h left in this pass
+2026-11-17 13:58:06  [opt_search] 2394/2560 of this pass done (0 failed), 10.7 h elapsed, about 59 min left in this pass
+2026-11-17 14:13:36  [opt_search] 2422/2560 of this pass done (0 failed), 11.0 h elapsed, about 44 min left in this pass
+2026-11-17 14:15:52  [opt_search] 2432/2560 of this pass done (0 failed), 11.0 h elapsed, about 39 min left in this pass
+2026-11-17 14:31:10  [opt_search] 2475/2560 of this pass done (0 failed), 11.3 h elapsed, about 26 min left in this pass
+2026-11-17 14:35:41  [opt_search] 2496/2560 of this pass done (0 failed), 11.3 h elapsed, about 20 min left in this pass
+2026-11-17 14:50:56  [opt_search] 2541/2560 of this pass done (0 failed), 11.6 h elapsed, about 6 min left in this pass
+2026-11-17 14:53:32  [opt_search] 2560/2560 of this pass done (0 failed), 11.6 h elapsed, about 0 min left in this pass
+2026-11-17 14:53:33  [opt_search] done: 2560/2560 runs complete; 2560 run now in 11.6 h
+2026-11-17 14:55:54  [selection] opt_tuned selected and frozen in ./results_supplementary/selection.json
+2026-11-17 14:55:54  [sam_search] 0/970 complete; running 970 (32 at a time on GPUs [0, 1, 2, 3])
+2026-11-17 15:10:55  [sam_search] 16/970 of this pass done (0 failed), 15 min elapsed, about 24.9 h left in this pass
+2026-11-17 15:11:20  [sam_search] 24/970 of this pass done (0 failed), 15 min elapsed, about 16.8 h left in this pass
+2026-11-17 15:25:51  [sam_search] 48/970 of this pass done (0 failed), 30 min elapsed, about 15.7 h left in this pass
+2026-11-17 15:35:48  [sam_search] 72/970 of this pass done (0 failed), 40 min elapsed, about 13.6 h left in this pass
+2026-11-17 15:37:00  [sam_search] 96/970 of this pass done (0 failed), 41 min elapsed, about 10.3 h left in this pass
+2026-11-17 15:45:12  [sam_search] 120/970 of this pass done (0 failed), 49 min elapsed, about 10.1 h left in this pass
+2026-11-17 15:52:39  [sam_search] 144/970 of this pass done (0 failed), 57 min elapsed, about 9.8 h left in this pass
+2026-11-17 16:00:51  [sam_search] 168/970 of this pass done (0 failed), 1.1 h elapsed, about 9.7 h left in this pass
+2026-11-17 16:02:22  [sam_search] 192/970 of this pass done (0 failed), 1.1 h elapsed, about 8.8 h left in this pass
+2026-11-17 16:16:16  [sam_search] 216/970 of this pass done (0 failed), 1.3 h elapsed, about 9.2 h left in this pass
+2026-11-17 16:30:15  [sam_search] 240/970 of this pass done (0 failed), 1.6 h elapsed, about 9.3 h left in this pass
+2026-11-17 16:38:57  [sam_search] 264/970 of this pass done (0 failed), 1.7 h elapsed, about 8.9 h left in this pass
+2026-11-17 16:41:24  [sam_search] 288/970 of this pass done (0 failed), 1.8 h elapsed, about 8.1 h left in this pass
+2026-11-17 16:49:06  [sam_search] 312/970 of this pass done (0 failed), 1.9 h elapsed, about 7.9 h left in this pass
+2026-11-17 16:56:49  [sam_search] 336/970 of this pass done (0 failed), 2.0 h elapsed, about 7.8 h left in this pass
+2026-11-17 17:03:57  [sam_search] 360/970 of this pass done (0 failed), 2.1 h elapsed, about 7.6 h left in this pass
+2026-11-17 17:06:28  [sam_search] 384/970 of this pass done (0 failed), 2.2 h elapsed, about 7.2 h left in this pass
+2026-11-17 17:25:57  [sam_search] 389/970 of this pass done (0 failed), 2.5 h elapsed, about 8.1 h left in this pass
+2026-11-17 17:28:50  [sam_search] 408/970 of this pass done (0 failed), 2.5 h elapsed, about 6.6 h left in this pass
+2026-11-17 17:48:47  [sam_search] 421/970 of this pass done (0 failed), 2.9 h elapsed, about 6.5 h left in this pass
+2026-11-17 17:51:19  [sam_search] 432/970 of this pass done (0 failed), 2.9 h elapsed, about 5.9 h left in this pass
+2026-11-17 18:08:46  [sam_search] 453/970 of this pass done (0 failed), 3.2 h elapsed, about 5.3 h left in this pass
+2026-11-17 18:09:10  [sam_search] 456/970 of this pass done (0 failed), 3.2 h elapsed, about 5.1 h left in this pass
+2026-11-17 18:11:36  [sam_search] 480/970 of this pass done (0 failed), 3.3 h elapsed, about 4.1 h left in this pass
+2026-11-17 18:26:53  [sam_search] 495/970 of this pass done (0 failed), 3.5 h elapsed, about 3.9 h left in this pass
+2026-11-17 18:27:52  [sam_search] 504/970 of this pass done (0 failed), 3.5 h elapsed, about 3.7 h left in this pass
+2026-11-17 18:42:58  [sam_search] 522/970 of this pass done (0 failed), 3.8 h elapsed, about 3.5 h left in this pass
+2026-11-17 18:43:30  [sam_search] 528/970 of this pass done (0 failed), 3.8 h elapsed, about 3.3 h left in this pass
+2026-11-17 18:59:22  [sam_search] 549/970 of this pass done (0 failed), 4.1 h elapsed, about 3.1 h left in this pass
+2026-11-17 19:00:09  [sam_search] 552/970 of this pass done (0 failed), 4.1 h elapsed, about 3.0 h left in this pass
+2026-11-17 19:02:46  [sam_search] 576/970 of this pass done (0 failed), 4.1 h elapsed, about 2.6 h left in this pass
+2026-11-17 19:17:48  [sam_search] 584/970 of this pass done (0 failed), 4.4 h elapsed, about 2.6 h left in this pass
+2026-11-17 19:22:56  [sam_search] 600/970 of this pass done (0 failed), 4.5 h elapsed, about 2.5 h left in this pass
+2026-11-17 19:38:18  [sam_search] 620/970 of this pass done (0 failed), 4.7 h elapsed, about 2.4 h left in this pass
+2026-11-17 19:42:13  [sam_search] 624/970 of this pass done (0 failed), 4.8 h elapsed, about 2.3 h left in this pass
+2026-11-17 19:55:35  [sam_search] 648/970 of this pass done (0 failed), 5.0 h elapsed, about 2.1 h left in this pass
+2026-11-17 20:04:36  [sam_search] 672/970 of this pass done (0 failed), 5.1 h elapsed, about 1.9 h left in this pass
+2026-11-17 20:14:39  [sam_search] 696/970 of this pass done (0 failed), 5.3 h elapsed, about 1.7 h left in this pass
+2026-11-17 20:27:43  [sam_search] 720/970 of this pass done (0 failed), 5.5 h elapsed, about 1.6 h left in this pass
+2026-11-17 20:39:42  [sam_search] 744/970 of this pass done (0 failed), 5.7 h elapsed, about 1.5 h left in this pass
+2026-11-17 20:49:35  [sam_search] 768/970 of this pass done (0 failed), 5.9 h elapsed, about 1.3 h left in this pass
+2026-11-17 21:04:58  [sam_search] 791/970 of this pass done (0 failed), 6.2 h elapsed, about 1.2 h left in this pass
+2026-11-17 21:05:00  [sam_search] 792/970 of this pass done (0 failed), 6.2 h elapsed, about 1.2 h left in this pass
+2026-11-17 21:21:08  [sam_search] 811/970 of this pass done (0 failed), 6.4 h elapsed, about 1.1 h left in this pass
+2026-11-17 21:23:36  [sam_search] 816/970 of this pass done (0 failed), 6.5 h elapsed, about 1.0 h left in this pass
+2026-11-17 21:35:33  [sam_search] 840/970 of this pass done (0 failed), 6.7 h elapsed, about 50 min left in this pass
+2026-11-17 21:45:38  [sam_search] 864/970 of this pass done (0 failed), 6.8 h elapsed, about 39 min left in this pass
+2026-11-17 21:56:32  [sam_search] 888/970 of this pass done (0 failed), 7.0 h elapsed, about 29 min left in this pass
+2026-11-17 22:09:52  [sam_search] 912/970 of this pass done (0 failed), 7.2 h elapsed, about 20 min left in this pass
+2026-11-17 22:20:39  [sam_search] 936/970 of this pass done (0 failed), 7.4 h elapsed, about 12 min left in this pass
+2026-11-17 22:26:13  [sam_search] 960/970 of this pass done (0 failed), 7.5 h elapsed, about 3 min left in this pass
+2026-11-17 22:34:41  [sam_search] 970/970 of this pass done (0 failed), 7.6 h elapsed, about 0 min left in this pass
+2026-11-17 22:34:42  [sam_search] done: 970/970 runs complete; 970 run now in 7.6 h
+2026-11-17 22:35:14  [selection] sam_tuned selected and frozen in ./results_supplementary/selection.json
+2026-11-17 22:35:14  [headline] 0/1400 complete; running 1400 (32 at a time on GPUs [0, 1, 2, 3])
+2026-11-17 22:51:42  [headline] 1/1400 of this pass done (0 failed), 16 min elapsed, about 383.2 h left in this pass
+2026-11-17 23:07:35  [headline] 33/1400 of this pass done (0 failed), 32 min elapsed, about 19.9 h left in this pass
+2026-11-17 23:07:52  [headline] 35/1400 of this pass done (0 failed), 33 min elapsed, about 19.1 h left in this pass
+2026-11-17 23:20:45  [headline] 70/1400 of this pass done (0 failed), 46 min elapsed, about 12.5 h left in this pass
+2026-11-17 23:37:04  [headline] 73/1400 of this pass done (0 failed), 1.0 h elapsed, about 14.9 h left in this pass
+2026-11-17 23:57:23  [headline] 103/1400 of this pass done (0 failed), 1.4 h elapsed, about 8.0 h left in this pass
+2026-11-17 23:58:34  [headline] 105/1400 of this pass done (0 failed), 1.4 h elapsed, about 7.9 h left in this pass
+2026-11-18 00:14:10  [headline] 133/1400 of this pass done (0 failed), 1.6 h elapsed, about 6.9 h left in this pass
+2026-11-18 00:20:46  [headline] 140/1400 of this pass done (0 failed), 1.8 h elapsed, about 7.0 h left in this pass
+2026-11-18 00:35:08  [headline] 175/1400 of this pass done (0 failed), 2.0 h elapsed, about 6.4 h left in this pass
+2026-11-18 00:42:00  [headline] 210/1400 of this pass done (0 failed), 2.1 h elapsed, about 6.0 h left in this pass
+2026-11-18 00:48:21  [headline] 245/1400 of this pass done (0 failed), 2.2 h elapsed, about 5.9 h left in this pass
+2026-11-18 01:02:04  [headline] 280/1400 of this pass done (0 failed), 2.4 h elapsed, about 5.8 h left in this pass
+2026-11-18 01:11:18  [headline] 315/1400 of this pass done (0 failed), 2.6 h elapsed, about 5.7 h left in this pass
+2026-11-18 01:17:58  [headline] 350/1400 of this pass done (0 failed), 2.7 h elapsed, about 5.5 h left in this pass
+2026-11-18 01:24:20  [headline] 385/1400 of this pass done (0 failed), 2.8 h elapsed, about 5.4 h left in this pass
+2026-11-18 01:30:39  [headline] 420/1400 of this pass done (0 failed), 2.9 h elapsed, about 5.2 h left in this pass
+2026-11-18 01:39:58  [headline] 455/1400 of this pass done (0 failed), 3.1 h elapsed, about 5.2 h left in this pass
+2026-11-18 01:47:23  [headline] 490/1400 of this pass done (0 failed), 3.2 h elapsed, about 5.0 h left in this pass
+2026-11-18 01:54:29  [headline] 525/1400 of this pass done (0 failed), 3.3 h elapsed, about 4.9 h left in this pass
+2026-11-18 02:01:30  [headline] 560/1400 of this pass done (0 failed), 3.4 h elapsed, about 4.7 h left in this pass
+2026-11-18 02:08:07  [headline] 595/1400 of this pass done (0 failed), 3.5 h elapsed, about 4.6 h left in this pass
+2026-11-18 02:23:17  [headline] 601/1400 of this pass done (0 failed), 3.8 h elapsed, about 4.8 h left in this pass
+2026-11-18 02:32:54  [headline] 630/1400 of this pass done (0 failed), 4.0 h elapsed, about 4.4 h left in this pass
+2026-11-18 02:44:59  [headline] 665/1400 of this pass done (0 failed), 4.2 h elapsed, about 4.2 h left in this pass
+2026-11-18 02:58:57  [headline] 700/1400 of this pass done (0 failed), 4.4 h elapsed, about 4.1 h left in this pass
+2026-11-18 03:10:18  [headline] 735/1400 of this pass done (0 failed), 4.6 h elapsed, about 3.9 h left in this pass
+2026-11-18 03:21:41  [headline] 770/1400 of this pass done (0 failed), 4.8 h elapsed, about 3.6 h left in this pass
+2026-11-18 03:39:22  [headline] 771/1400 of this pass done (0 failed), 5.1 h elapsed, about 3.8 h left in this pass
+2026-11-18 03:57:15  [headline] 803/1400 of this pass done (0 failed), 5.4 h elapsed, about 3.1 h left in this pass
+2026-11-18 03:59:42  [headline] 805/1400 of this pass done (0 failed), 5.4 h elapsed, about 3.1 h left in this pass
+2026-11-18 04:15:22  [headline] 834/1400 of this pass done (0 failed), 5.7 h elapsed, about 2.9 h left in this pass
+2026-11-18 04:19:47  [headline] 840/1400 of this pass done (0 failed), 5.7 h elapsed, about 2.8 h left in this pass
+2026-11-18 04:31:57  [headline] 875/1400 of this pass done (0 failed), 5.9 h elapsed, about 2.6 h left in this pass
+2026-11-18 04:38:11  [headline] 910/1400 of this pass done (0 failed), 6.0 h elapsed, about 2.4 h left in this pass
+2026-11-18 04:44:39  [headline] 945/1400 of this pass done (0 failed), 6.2 h elapsed, about 2.2 h left in this pass
+2026-11-18 04:57:57  [headline] 980/1400 of this pass done (0 failed), 6.4 h elapsed, about 2.0 h left in this pass
+2026-11-18 05:08:13  [headline] 1015/1400 of this pass done (0 failed), 6.5 h elapsed, about 1.9 h left in this pass
+2026-11-18 05:15:33  [headline] 1050/1400 of this pass done (0 failed), 6.7 h elapsed, about 1.7 h left in this pass
+2026-11-18 05:22:15  [headline] 1085/1400 of this pass done (0 failed), 6.8 h elapsed, about 1.6 h left in this pass
+2026-11-18 05:28:33  [headline] 1120/1400 of this pass done (0 failed), 6.9 h elapsed, about 1.5 h left in this pass
+2026-11-18 05:35:58  [headline] 1155/1400 of this pass done (0 failed), 7.0 h elapsed, about 1.4 h left in this pass
+2026-11-18 05:42:32  [headline] 1190/1400 of this pass done (0 failed), 7.1 h elapsed, about 1.2 h left in this pass
+2026-11-18 05:49:16  [headline] 1225/1400 of this pass done (0 failed), 7.2 h elapsed, about 1.1 h left in this pass
+2026-11-18 05:56:20  [headline] 1260/1400 of this pass done (0 failed), 7.4 h elapsed, about 59 min left in this pass
+2026-11-18 06:02:59  [headline] 1295/1400 of this pass done (0 failed), 7.5 h elapsed, about 51 min left in this pass
+2026-11-18 06:18:00  [headline] 1320/1400 of this pass done (0 failed), 7.7 h elapsed, about 34 min left in this pass
+2026-11-18 06:25:50  [headline] 1330/1400 of this pass done (0 failed), 7.8 h elapsed, about 28 min left in this pass
+2026-11-18 06:37:56  [headline] 1365/1400 of this pass done (0 failed), 8.0 h elapsed, about 14 min left in this pass
+2026-11-18 06:45:32  [headline] 1400/1400 of this pass done (0 failed), 8.2 h elapsed, about 0 min left in this pass
+2026-11-18 06:45:33  [headline] done: 1400/1400 runs complete; 1400 run now in 8.2 h
+2026-11-18 06:45:33  [timing] 0/280 measured; measuring 280 (4 at a time, each alone on its GPU)
+2026-11-18 06:53:20  [timing] done: 280/280 cells measured
+2026-11-18 06:53:23      [table] ./results_supplementary/tables/selected_hyperparameters.csv
+2026-11-18 06:53:23      [table] ./results_supplementary/tables/headline.csv
+2026-11-18 06:53:23      [table] ./results_supplementary/tables/headline.md
+2026-11-18 06:53:23      [table] ./results_supplementary/tables/gain_over_erm.csv
+2026-11-18 06:53:23      [table] ./results_supplementary/tables/rankings.csv
+2026-11-18 06:53:23      [table] ./results_supplementary/tables/timing.csv
+2026-11-18 06:53:23  
+2026-11-18 06:53:23  === study complete in 27.7 h of this launch: opt_search 2560/2560, sam_search 970/970, headline 1400/1400, timing 280/280 ===

@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "optframework"
+version = "1.0.0"
+description = "Open, equal-budget benchmarking of first- and second-order optimizers and sharpness-aware minimization"
+readme = "README.md"
+requires-python = ">=3.10"
+# The project's own code is MIT; the vendored and adapted parts keep their upstream licenses
+# (THIRD_PARTY_NOTICES.md), all of them permissive.
+license = "MIT AND Apache-2.0 AND BSD-3-Clause"
+license-files = ["LICENSE", "LICENSE.txt", "THIRD_PARTY_NOTICES.md", "licenses/*.txt"]
+authors = [
+    { name = "Rafał Wolniak", email = "rafal.wolniak@gmail.com" },
+    { name = "Adam Kurowski", email = "adam.kurowski@pg.edu.pl" },
+    { name = "Bożena Kostek", email = "bozena.kostek@pg.edu.pl" },
+]
+keywords = [
+    "sharpness-aware minimization",
+    "second-order optimization",
+    "deep learning optimizers",
+    "benchmarking",
+    "reproducibility",
+    "hyperparameter optimization",
+]
+classifiers = [
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "torch>=2.1",
+    "torchvision>=0.16",
+    "numpy",
+    "scipy",
+    "pandas",
+    "matplotlib",
+    "psutil",
+]
+
+[project.optional-dependencies]
+# The language-model benchmark only.
+llm = ["transformers", "datasets", "tiktoken"]
+
+[project.urls]
+Repository = "https://github.com/Raaafal/optframework"
+
+[tool.setuptools]
+# `run.py`, `hpsearch.py` and `supplementary_runs.py` are top-level scripts, not part of the
+# importable package.
+# `optframework/_kl.py` is fetched after installation by a one-time `python -m optframework.fetch_kl`
+# (its upstream specifies no license); setup.py and MANIFEST.in keep it out of every wheel and sdist.
+packages = ["optframework"]

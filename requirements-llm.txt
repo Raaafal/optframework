@@ -1,0 +1,5 @@
+# Extra dependencies for the language-model benchmark (GPT-2 / WikiText-103).
+# Install on top of requirements.txt:  pip install -r requirements-llm.txt
+transformers>=4.40
+datasets>=2.19
+tiktoken>=0.6

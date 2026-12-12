@@ -1,0 +1,71 @@
+{
+  "code_version": "src:85c1a1b4ae84",
+  "design": {
+    "common": {
+      "augment": true,
+      "batch_size": 128,
+      "data_root": "./data",
+      "device": "cuda",
+      "download": false,
+      "num_workers": 2,
+      "val_batch_size": 256,
+      "val_fraction": 0.1
+    },
+    "datasets": [
+      "cifar10",
+      "fashionmnist"
+    ],
+    "domain": "vision-supplementary",
+    "final_epochs": 50,
+    "final_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "models": [
+      "resnet",
+      "cnn",
+      "mlp",
+      "vit"
+    ],
+    "name": "supplementary",
+    "opt_trials": 32,
+    "optimizers": [
+      "adamw",
+      "sgd",
+      "soap",
+      "kl-soap",
+      "kl-shampoo"
+    ],
+    "probes": true,
+    "reference": [
+      "resnet",
+      "cifar10"
+    ],
+    "sam_trials": 16,
+    "sams": [
+      "erm",
+      "sam",
+      "asam",
+      "looksam",
+      "msam",
+      "saf",
+      "mesa"
+    ],
+    "search_epochs": 50,
+    "search_seeds": [
+      10,
+      11
+    ]
+  },
+  "fingerprint": "e488d27c94d6f2cda07c28e0c0124f50499ad6f2c70a8fecf2773af21c7c0680",
+  "gpus": [
+    "NVIDIA H100",
+    "NVIDIA H100",
+    "NVIDIA H100",
+    "NVIDIA H100"
+  ],
+  "started": "2026-11-17 03:13:47"
+}

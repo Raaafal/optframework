@@ -1,0 +1,267 @@
+{
+  "config": {
+    "sam": "looksam",
+    "optimizer": "adamw",
+    "model": "gpt2-large",
+    "dataset": "wikitext103",
+    "seed": 0,
+    "epochs": 4,
+    "batch_size": 40,
+    "val_batch_size": 40,
+    "val_fraction": 0.0,
+    "warmup_epochs": 0,
+    "min_lr": 0.0,
+    "label_smoothing": 0.0,
+    "augment": false,
+    "download": false,
+    "log_sharpness": true,
+    "hessian_sharpness": false,
+    "device": "cuda",
+    "num_workers": 4,
+    "data_root": "./data",
+    "out_dir": "./results_llm_h100/headline",
+    "block_size": 1024,
+    "max_train_blocks": 14650,
+    "max_eval_blocks": 0,
+    "pretrained": true,
+    "use_compile": false,
+    "sam_hparams": {
+      "rho": 0.103359159898254,
+      "alpha": 0.17298057251609802,
+      "k": 5
+    },
+    "optimizer_hparams": {
+      "lr": 0.00014733530030800002,
+      "weight_decay": 0.006446808129295
+    }
+  },
+  "config_flat": {
+    "sam": "looksam",
+    "optimizer": "adamw",
+    "model": "gpt2-large",
+    "dataset": "wikitext103",
+    "seed": 0,
+    "epochs": 4,
+    "batch_size": 40,
+    "val_batch_size": 40,
+    "val_fraction": 0.0,
+    "warmup_epochs": 0,
+    "min_lr": 0.0,
+    "label_smoothing": 0.0,
+    "augment": false,
+    "sam.rho": 0.103359159898254,
+    "sam.alpha": 0.17298057251609802,
+    "sam.k": 5,
+    "optimizer.lr": 0.00014733530030800002,
+    "optimizer.weight_decay": 0.006446808129295
+  },
+  "metadata": {
+    "timestamp": "2026-06-12T19:42:38",
+    "framework_version": "0.1.0",
+    "torch_version": "2.9.0+cu128",
+    "python_version": "3.11.11",
+    "platform": "Linux-4.18.0-553.124.1.el8_10.x86_64-x86_64-with-glibc2.35",
+    "device": "cuda",
+    "num_parameters": 774030080,
+    "dataset_spec": {
+      "name": "wikitext103",
+      "in_channels": 0,
+      "num_classes": 50257,
+      "image_size": 1024,
+      "mean": [
+        0.0
+      ],
+      "std": [
+        1.0
+      ],
+      "task": "lm",
+      "block_size": 1024
+    },
+    "dataset_sizes": {
+      "train": 14650,
+      "val": 241,
+      "test": 276
+    },
+    "effective_optimizer_hparams": {
+      "lr": 0.00014733530030800002,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "weight_decay": 0.006446808129295,
+      "amsgrad": false,
+      "maximize": false,
+      "foreach": null,
+      "capturable": false,
+      "differentiable": false,
+      "fused": null,
+      "decoupled_weight_decay": true
+    },
+    "effective_optimizer_param_groups": [
+      {
+        "lr": 2.1576755176028395e-05,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "weight_decay": 0.006446808129295,
+        "amsgrad": false,
+        "maximize": false,
+        "foreach": null,
+        "capturable": false,
+        "differentiable": false,
+        "fused": null,
+        "decoupled_weight_decay": true
+      }
+    ],
+    "effective_sam_hparams": {
+      "rho": 0.103359159898254,
+      "alpha": 0.17298057251609802,
+      "k": 5
+    },
+    "effective_batch_size": 12,
+    "effective_val_batch_size": 12,
+    "flops_per_sample_forward": 1774570700800.0,
+    "flops_per_sample_forward_backward": 5420348866560.0,
+    "hardware": {
+      "platform": "Linux-4.18.0-553.124.1.el8_10.x86_64-x86_64-with-glibc2.35",
+      "machine": "x86_64",
+      "processor": "x86_64",
+      "python_version": "3.11.11",
+      "torch_version": "2.9.0+cu128",
+      "cuda_available": true,
+      "cpu": {
+        "model": "AMD EPYC 9334 32-Core Processor",
+        "logical_cores": 128,
+        "physical_cores": 64,
+        "max_freq_mhz": 3910.3
+      },
+      "memory": {
+        "total_gb": 811.3
+      },
+      "cuda_version": "12.8",
+      "cudnn_version": 91002,
+      "gpu": [
+        {
+          "index": 0,
+          "name": "NVIDIA H100",
+          "total_memory_gb": 99.95,
+          "compute_capability": "9.0",
+          "multiprocessors": 132
+        }
+      ]
+    },
+    "resource_usage": {
+      "system_memory_total_gb": 811.3,
+      "system_memory_used_gb": 17.61,
+      "system_memory_percent": 2.2,
+      "process_rss_gb": 1.671,
+      "gpu_mem_allocated_gb": 12.567,
+      "gpu_mem_reserved_gb": 78.67,
+      "gpu_peak_mem_allocated_gb": 76.274,
+      "gpu_peak_mem_reserved_gb": 78.67,
+      "gpu_mem_used_gb": 79.459,
+      "gpu_mem_total_gb": 99.95
+    }
+  },
+  "history": [
+    {
+      "epoch": 0,
+      "lr": 0.00014733530030800002,
+      "train_loss": 2.7588498975409834,
+      "train_acc": 0.455840897690403,
+      "val_loss": 2.695993257261411,
+      "val_acc": 0.4643088692946058,
+      "test_loss": 2.6739130434782608,
+      "test_acc": 0.4690047554347826,
+      "train_seconds": 832.3409674167633,
+      "samples_per_sec": 18011.080298650784,
+      "seconds": 840.3151907920837,
+      "train_ppl": 15.781681955536571,
+      "val_ppl": 14.82023174798319,
+      "test_ppl": 14.49658411616719,
+      "grad_norm": 0.5310621857643127,
+      "sharpness": 0.03125
+    },
+    {
+      "epoch": 1,
+      "lr": 0.00012575854513197164,
+      "train_loss": 2.3944031762295084,
+      "train_acc": 0.5002897002006489,
+      "val_loss": 2.7046810165975104,
+      "val_acc": 0.4658567816390041,
+      "test_loss": 2.686820652173913,
+      "test_acc": 0.46963102921195654,
+      "train_seconds": 832.4300744533539,
+      "samples_per_sec": 18009.152312096165,
+      "seconds": 840.4086027145386,
+      "train_ppl": 10.961653930799208,
+      "val_ppl": 14.949547272429246,
+      "test_ppl": 14.68491317553677,
+      "grad_norm": 0.598448634147644,
+      "sharpness": 0.03125
+    },
+    {
+      "epoch": 2,
+      "lr": 7.366765015400001e-05,
+      "train_loss": 2.019563268442623,
+      "train_acc": 0.5547776185749659,
+      "val_loss": 2.750194502074689,
+      "val_acc": 0.4661080134854772,
+      "test_loss": 2.7411684782608696,
+      "test_acc": 0.4683997112771739,
+      "train_seconds": 832.3349642753601,
+      "samples_per_sec": 18011.21020195474,
+      "seconds": 840.3272023200989,
+      "train_ppl": 7.535033428078127,
+      "val_ppl": 15.645674704451077,
+      "test_ppl": 15.505091878381853,
+      "grad_norm": 0.7754587531089783,
+      "sharpness": 0.03125
+    },
+    {
+      "epoch": 3,
+      "lr": 2.1576755176028395e-05,
+      "train_loss": 1.6948834528688526,
+      "train_acc": 0.6108480484759221,
+      "val_loss": 2.8331820539419086,
+      "val_acc": 0.46314996109958506,
+      "test_loss": 2.824048913043478,
+      "test_acc": 0.4662272135416667,
+      "train_seconds": 832.4495370388031,
+      "samples_per_sec": 18008.73125994808,
+      "seconds": 840.4198544025421,
+      "train_ppl": 5.446011211241272,
+      "val_ppl": 16.99946807637879,
+      "test_ppl": 16.844916384743208,
+      "grad_norm": 0.9288759231567383,
+      "sharpness": 0.046875
+    }
+  ],
+  "summary": {
+    "best_val_acc": 0.4661080134854772,
+    "best_epoch": 2,
+    "test_acc_at_best_val": 0.4683997112771739,
+    "final_train_loss": 1.6948834528688526,
+    "final_train_acc": 0.6108480484759221,
+    "final_val_acc": 0.46314996109958506,
+    "final_test_acc": 0.4662272135416667,
+    "total_seconds": 3364.174728155136,
+    "total_train_seconds": 3329.5555431842804,
+    "num_parameters": 774030080,
+    "base_lr": 0.00014733530030800002,
+    "val_ppl_at_best_val": 15.645674704451077,
+    "test_ppl_at_best_val": 15.505091878381853,
+    "final_val_ppl": 16.99946807637879,
+    "final_test_ppl": 16.844916384743208,
+    "final_sharpness": 0.046875,
+    "final_grad_norm": 0.9288759231567383,
+    "forward_passes": 5856,
+    "backward_passes": 5856,
+    "forward_passes_per_step": 1.2,
+    "backward_passes_per_step": 1.2,
+    "total_train_flops": 3.808987555509043e+17
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "config": {
+    "sam": "msam",
+    "optimizer": "adamw",
+    "model": "resnet",
+    "dataset": "fashionmnist",
+    "seed": 0,
+    "epochs": 2,
+    "batch_size": 128,
+    "val_batch_size": 256,
+    "val_fraction": 0.1,
+    "warmup_epochs": 0,
+    "min_lr": 0.0,
+    "label_smoothing": 0.0,
+    "augment": true,
+    "download": false,
+    "log_sharpness": false,
+    "hessian_sharpness": false,
+    "device": "cuda",
+    "num_workers": 2,
+    "data_root": "./data",
+    "out_dir": "./results_supplementary/preflight",
+    "block_size": 1024,
+    "max_train_blocks": 0,
+    "max_eval_blocks": 0,
+    "pretrained": true,
+    "use_compile": false,
+    "deterministic": false,
+    "fp32_lm_loss": false,
+    "sam_hparams": {},
+    "optimizer_hparams": {}
+  },
+  "config_flat": {
+    "sam": "msam",
+    "optimizer": "adamw",
+    "model": "resnet",
+    "dataset": "fashionmnist",
+    "seed": 0,
+    "epochs": 2,
+    "batch_size": 128,
+    "val_batch_size": 256,
+    "val_fraction": 0.1,
+    "warmup_epochs": 0,
+    "min_lr": 0.0,
+    "label_smoothing": 0.0,
+    "augment": true,
+    "block_size": 1024,
+    "max_train_blocks": 0,
+    "max_eval_blocks": 0,
+    "pretrained": true,
+    "use_compile": false,
+    "log_sharpness": false,
+    "hessian_sharpness": false,
+    "deterministic": false,
+    "fp32_lm_loss": false
+  },
+  "metadata": {
+    "timestamp": "2026-11-17T03:14:45",
+    "framework_version": "0.1.0",
+    "code_version": {
+      "git_commit": null,
+      "git_dirty": null,
+      "source_sha256": "85c1a1b4ae84888e809380087f2a0d7bd1fbe29f905d72f9b2795a41b0f591a4"
+    },
+    "torch_version": "2.9.0+cu128",
+    "python_version": "3.11.11",
+    "platform": "Linux-4.18.0-553.182.1.el8_10.x86_64-x86_64-with-glibc2.35",
+    "device": "cuda",
+    "num_parameters": 9690,
+    "dataset_spec": {
+      "name": "fashionmnist",
+      "in_channels": 1,
+      "num_classes": 10,
+      "image_size": 28,
+      "mean": [
+        0.286
+      ],
+      "std": [
+        0.353
+      ],
+      "task": "classification",
+      "block_size": 0
+    },
+    "dataset_sizes": {
+      "train": 54000,
+      "val": 6000,
+      "test": 10000
+    },
+    "effective_optimizer_hparams": {
+      "lr": 0.001,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "weight_decay": 0.01,
+      "amsgrad": false,
+      "maximize": false,
+      "foreach": null,
+      "capturable": false,
+      "differentiable": false,
+      "fused": null,
+      "decoupled_weight_decay": true
+    },
+    "effective_optimizer_param_groups": [
+      {
+        "lr": 0.001,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "weight_decay": 0.01,
+        "amsgrad": false,
+        "maximize": false,
+        "foreach": null,
+        "capturable": false,
+        "differentiable": false,
+        "fused": null,
+        "decoupled_weight_decay": true
+      }
+    ],
+    "optimizer_param_group_sizes": [
+      {
+        "tensors": 17,
+        "parameters": 9690
+      }
+    ],
+    "effective_sam_hparams": {
+      "rho": 0.3,
+      "momentum": 0.9
+    },
+    "effective_batch_size": 128,
+    "effective_val_batch_size": 256,
+    "flops_per_sample_forward": 14676800.0,
+    "flops_per_sample_forward_backward": 43804608.0,
+    "hardware": {
+      "platform": "Linux-4.18.0-553.182.1.el8_10.x86_64-x86_64-with-glibc2.35",
+      "machine": "x86_64",
+      "processor": "x86_64",
+      "python_version": "3.11.11",
+      "torch_version": "2.9.0+cu128",
+      "cuda_available": true,
+      "cpu": {
+        "model": "AMD EPYC 9334 32-Core Processor",
+        "logical_cores": 128,
+        "physical_cores": 64,
+        "max_freq_mhz": 3910.3
+      },
+      "memory": {
+        "total_gb": 811.3
+      },
+      "cuda_version": "12.8",
+      "cudnn_version": 91002,
+      "gpu": [
+        {
+          "index": 0,
+          "name": "NVIDIA H100",
+          "total_memory_gb": 99.95,
+          "compute_capability": "9.0",
+          "multiprocessors": 132
+        }
+      ]
+    },
+    "resource_usage": {
+      "system_memory_total_gb": 811.3,
+      "system_memory_used_gb": 61.94,
+      "system_memory_percent": 7.6,
+      "process_rss_gb": 1.748,
+      "process_peak_rss_gb": 1.749,
+      "gpu_mem_allocated_gb": 0.069,
+      "gpu_mem_reserved_gb": 0.357,
+      "gpu_peak_mem_allocated_gb": 0.182,
+      "gpu_peak_mem_reserved_gb": 0.357,
+      "gpu_mem_used_gb": 10.779,
+      "gpu_mem_total_gb": 99.95
+    },
+    "library_versions": {
+      "numpy": "1.26.4",
+      "scipy": "1.12.0",
+      "pandas": "2.0.3",
+      "torchvision": "0.24.0",
+      "transformers": "4.57.6",
+      "datasets": "4.8.4",
+      "tiktoken": "0.12.0",
+      "matplotlib": "3.8.3",
+      "psutil": "7.2.2"
+    },
+    "data_provenance": null,
+    "model_provenance": null
+  },
+  "history": [
+    {
+      "epoch": 0,
+      "lr": 0.001,
+      "train_loss": 1.3740019255214266,
+      "train_acc": 0.5651111111111111,
+      "val_loss": 0.9925847546259562,
+      "val_acc": 0.7081666666666667,
+      "test_loss": 0.9977225018501281,
+      "test_acc": 0.7041,
+      "train_seconds": 6.0600879192352295,
+      "samples_per_sec": 8910.761810666056,
+      "seconds": 7.437401056289673
+    },
+    {
+      "epoch": 1,
+      "lr": 0.0005,
+      "train_loss": 0.972108674455572,
+      "train_acc": 0.678537037037037,
+      "val_loss": 0.8640893120765686,
+      "val_acc": 0.7205,
+      "test_loss": 0.8692068877220154,
+      "test_acc": 0.7177,
+      "train_seconds": 5.590423107147217,
+      "samples_per_sec": 9659.37621625854,
+      "seconds": 6.823021173477173
+    }
+  ],
+  "summary": {
+    "best_val_acc": 0.7205,
+    "best_epoch": 1,
+    "test_acc_at_best_val": 0.7177,
+    "final_train_loss": 0.972108674455572,
+    "final_train_acc": 0.678537037037037,
+    "final_val_acc": 0.7205,
+    "final_test_acc": 0.7177,
+    "diverged": false,
+    "epochs_completed": 2,
+    "total_seconds": 14.270526885986328,
+    "total_train_seconds": 11.650511026382446,
+    "num_parameters": 9690,
+    "base_lr": 0.001,
+    "forward_passes": 844,
+    "backward_passes": 844,
+    "forward_passes_per_step": 1.0,
+    "backward_passes_per_step": 1.0,
+    "total_train_flops": 4730897664000.0
+  }
+}

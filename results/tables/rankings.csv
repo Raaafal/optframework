@@ -1,0 +1,13 @@
+kind,name,mean_rank,rank_ci_lo,rank_ci_hi,n_cells
+optimizer,soap,1.366,1.188,1.562,56
+optimizer,kl-shampoo,2.929,2.643,3.196,56
+optimizer,kl-soap,3.446,3.071,3.804,56
+optimizer,adamw,3.554,3.25,3.857,56
+optimizer,sgd,3.705,3.402,4.0,56
+sam,erm,2.675,2.163,3.213,40
+sam,msam,3.35,2.675,4.025,40
+sam,mesa,3.65,3.1,4.175,40
+sam,saf,3.8,3.325,4.3,40
+sam,asam,4.05,3.625,4.463,40
+sam,sam,4.175,3.612,4.725,40
+sam,looksam,6.3,5.875,6.675,40

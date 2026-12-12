@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "optframework: Open, equal-budget benchmarking of first- and second-order optimizers and sharpness-aware minimization"
+abstract: >-
+  A minimal, transparent framework that composes any sharpness-aware
+  minimization variant with any first- or second-order optimizer under an
+  equal-budget hyperparameter-search protocol, with Student-t confidence
+  intervals over seeds, bootstrap rank intervals and compute-aware reporting,
+  across tiny vision models and GPT-2 language models.
+type: software
+authors:
+  - family-names: Wolniak
+    given-names: Rafał
+    email: rafal.wolniak@gmail.com
+    affiliation: "Multimedia Systems Department, Audio Acoustics Laboratory, Faculty of Electronics, Telecommunications and Informatics, Gdańsk University of Technology, 80-233 Gdańsk, Poland"
+  - family-names: Kurowski
+    given-names: Adam
+    email: adam.kurowski@pg.edu.pl
+    affiliation: "Multimedia Systems Department, Audio Acoustics Laboratory, Faculty of Electronics, Telecommunications and Informatics, Gdańsk University of Technology, 80-233 Gdańsk, Poland"
+  - family-names: Kostek
+    given-names: Bożena
+    email: bozena.kostek@pg.edu.pl
+    affiliation: "Multimedia Systems Department, Audio Acoustics Laboratory, Faculty of Electronics, Telecommunications and Informatics, Gdańsk University of Technology, 80-233 Gdańsk, Poland"
+version: "1.0.0"
+date-released: "2026-12-12"
+# The original code is MIT. The distribution also carries Apache-2.0 and BSD-3-Clause code
+# (THIRD_PARTY_NOTICES.md), which pyproject.toml declares as "MIT AND Apache-2.0 AND BSD-3-Clause".
+# CFF reads a list of licenses as alternatives, so only the license of the original code is given.
+license: MIT
+repository-code: "https://github.com/Raaafal/optframework"
+keywords:
+  - sharpness-aware minimization
+  - second-order optimization
+  - deep learning optimizers
+  - benchmarking
+  - reproducibility
+  - hyperparameter optimization
+  - open-source scientific software

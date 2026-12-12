@@ -1,0 +1,279 @@
+{
+  "config": {
+    "sam": "looksam",
+    "optimizer": "kl-shampoo",
+    "model": "gpt2",
+    "dataset": "wikitext103",
+    "seed": 0,
+    "epochs": 4,
+    "batch_size": 40,
+    "val_batch_size": 40,
+    "val_fraction": 0.0,
+    "warmup_epochs": 0,
+    "min_lr": 0.0,
+    "label_smoothing": 0.0,
+    "augment": false,
+    "download": false,
+    "log_sharpness": true,
+    "hessian_sharpness": false,
+    "device": "cuda",
+    "num_workers": 4,
+    "data_root": "./data",
+    "out_dir": "./results_llm_h100/headline",
+    "block_size": 1024,
+    "max_train_blocks": 14650,
+    "max_eval_blocks": 0,
+    "pretrained": true,
+    "use_compile": false,
+    "sam_hparams": {
+      "rho": 0.103359159898254,
+      "alpha": 0.17298057251609802,
+      "k": 5
+    },
+    "optimizer_hparams": {
+      "lr": 0.000189897654309,
+      "weight_decay": 0.002991503999259,
+      "precondition_frequency": 5,
+      "init_factor": 0.01001204447145
+    }
+  },
+  "config_flat": {
+    "sam": "looksam",
+    "optimizer": "kl-shampoo",
+    "model": "gpt2",
+    "dataset": "wikitext103",
+    "seed": 0,
+    "epochs": 4,
+    "batch_size": 40,
+    "val_batch_size": 40,
+    "val_fraction": 0.0,
+    "warmup_epochs": 0,
+    "min_lr": 0.0,
+    "label_smoothing": 0.0,
+    "augment": false,
+    "sam.rho": 0.103359159898254,
+    "sam.alpha": 0.17298057251609802,
+    "sam.k": 5,
+    "optimizer.lr": 0.000189897654309,
+    "optimizer.weight_decay": 0.002991503999259,
+    "optimizer.precondition_frequency": 5,
+    "optimizer.init_factor": 0.01001204447145
+  },
+  "metadata": {
+    "timestamp": "2026-06-11T04:34:03",
+    "framework_version": "0.1.0",
+    "torch_version": "2.9.0+cu128",
+    "python_version": "3.11.11",
+    "platform": "Linux-4.18.0-553.124.1.el8_10.x86_64-x86_64-with-glibc2.35",
+    "device": "cuda",
+    "num_parameters": 124439808,
+    "dataset_spec": {
+      "name": "wikitext103",
+      "in_channels": 0,
+      "num_classes": 50257,
+      "image_size": 1024,
+      "mean": [
+        0.0
+      ],
+      "std": [
+        1.0
+      ],
+      "task": "lm",
+      "block_size": 1024
+    },
+    "dataset_sizes": {
+      "train": 14650,
+      "val": 241,
+      "test": 276
+    },
+    "effective_optimizer_hparams": {
+      "lr": 0.000189897654309,
+      "betas": [
+        0.9,
+        0.98
+      ],
+      "shampoo_beta": -1.0,
+      "eps": 1e-08,
+      "weight_decay": 0.002991503999259,
+      "precondition_frequency": 5,
+      "normalize_grads": false
+    },
+    "effective_optimizer_param_groups": [
+      {
+        "lr": 2.7809867607843653e-05,
+        "betas": [
+          0.9,
+          0.98
+        ],
+        "shampoo_beta": -1.0,
+        "eps": 1e-08,
+        "weight_decay": 0.002991503999259,
+        "precondition_frequency": 5,
+        "normalize_grads": false
+      },
+      {
+        "lr": 2.7809867607843653e-05,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "weight_decay": 0.002991503999259,
+        "amsgrad": false,
+        "maximize": false,
+        "foreach": null,
+        "capturable": false,
+        "differentiable": false,
+        "fused": null,
+        "decoupled_weight_decay": true
+      }
+    ],
+    "effective_sam_hparams": {
+      "rho": 0.103359159898254,
+      "alpha": 0.17298057251609802,
+      "k": 5
+    },
+    "effective_batch_size": 40,
+    "effective_val_batch_size": 40,
+    "flops_per_sample_forward": 291648307200.0,
+    "flops_per_sample_forward_backward": 894272274432.0,
+    "hardware": {
+      "platform": "Linux-4.18.0-553.124.1.el8_10.x86_64-x86_64-with-glibc2.35",
+      "machine": "x86_64",
+      "processor": "x86_64",
+      "python_version": "3.11.11",
+      "torch_version": "2.9.0+cu128",
+      "cuda_available": true,
+      "cpu": {
+        "model": "AMD EPYC 9334 32-Core Processor",
+        "logical_cores": 128,
+        "physical_cores": 64,
+        "max_freq_mhz": 3910.3
+      },
+      "memory": {
+        "total_gb": 811.3
+      },
+      "cuda_version": "12.8",
+      "cudnn_version": 91002,
+      "gpu": [
+        {
+          "index": 0,
+          "name": "NVIDIA H100",
+          "total_memory_gb": 99.95,
+          "compute_capability": "9.0",
+          "multiprocessors": 132
+        }
+      ]
+    },
+    "resource_usage": {
+      "system_memory_total_gb": 811.3,
+      "system_memory_used_gb": 18.02,
+      "system_memory_percent": 2.2,
+      "process_rss_gb": 1.905,
+      "gpu_mem_allocated_gb": 4.369,
+      "gpu_mem_reserved_gb": 63.368,
+      "gpu_peak_mem_allocated_gb": 59.93,
+      "gpu_peak_mem_reserved_gb": 63.368,
+      "gpu_mem_used_gb": 64.464,
+      "gpu_mem_total_gb": 99.95
+    }
+  },
+  "history": [
+    {
+      "epoch": 0,
+      "lr": 0.000189897654309,
+      "train_loss": 3.280310792349727,
+      "train_acc": 0.3963502310664276,
+      "val_loss": 3.0150414937759336,
+      "val_acc": 0.4295254149377593,
+      "test_loss": 2.9778079710144927,
+      "test_acc": 0.43575917119565216,
+      "train_seconds": 270.4657971858978,
+      "samples_per_sec": 55427.932684945255,
+      "seconds": 272.6436173915863,
+      "train_ppl": 26.584033530352123,
+      "val_ppl": 20.389936978472722,
+      "test_ppl": 19.64470764536536,
+      "grad_norm": 0.441445916891098,
+      "sharpness": 0.03125
+    },
+    {
+      "epoch": 1,
+      "lr": 0.00016208778670115636,
+      "train_loss": 3.042264344262295,
+      "train_acc": 0.42427791741376364,
+      "val_loss": 2.9551996887966805,
+      "val_acc": 0.43626815352697096,
+      "test_loss": 2.9286684782608696,
+      "test_acc": 0.4422023607336957,
+      "train_seconds": 267.82892632484436,
+      "samples_per_sec": 55973.64035958266,
+      "seconds": 269.99998569488525,
+      "train_ppl": 20.95263353639393,
+      "val_ppl": 19.205557471603015,
+      "test_ppl": 18.702710843755764,
+      "grad_norm": 0.4326476454734802,
+      "sharpness": 0.03125
+    },
+    {
+      "epoch": 2,
+      "lr": 9.49488271545e-05,
+      "train_loss": 2.9325905054644807,
+      "train_acc": 0.4364171762935451,
+      "val_loss": 2.939639522821577,
+      "val_acc": 0.4393477697095436,
+      "test_loss": 2.9087409420289854,
+      "test_acc": 0.4442297894021739,
+      "train_seconds": 267.8838806152344,
+      "samples_per_sec": 55962.15780348619,
+      "seconds": 270.04903197288513,
+      "train_ppl": 18.77620741803594,
+      "val_ppl": 18.90902881019969,
+      "test_ppl": 18.33370083720149,
+      "grad_norm": 0.446108877658844,
+      "sharpness": 0.03125
+    },
+    {
+      "epoch": 3,
+      "lr": 2.7809867607843653e-05,
+      "train_loss": 2.875426912568306,
+      "train_acc": 0.4429730858307719,
+      "val_loss": 2.9344528008298756,
+      "val_acc": 0.43987049403526973,
+      "test_loss": 2.9042119565217392,
+      "test_acc": 0.444633152173913,
+      "train_seconds": 268.0369482040405,
+      "samples_per_sec": 55930.19955065289,
+      "seconds": 270.21367144584656,
+      "train_ppl": 17.732992943295276,
+      "val_ppl": 18.81120684160714,
+      "test_ppl": 18.250855516053246,
+      "grad_norm": 0.4875437021255493,
+      "sharpness": 0.03125
+    }
+  ],
+  "summary": {
+    "best_val_acc": 0.43987049403526973,
+    "best_epoch": 3,
+    "test_acc_at_best_val": 0.444633152173913,
+    "final_train_loss": 2.875426912568306,
+    "final_train_acc": 0.4429730858307719,
+    "final_val_acc": 0.43987049403526973,
+    "final_test_acc": 0.444633152173913,
+    "total_seconds": 1084.9072790145874,
+    "total_train_seconds": 1074.215552330017,
+    "num_parameters": 124439808,
+    "base_lr": 0.000189897654309,
+    "val_ppl_at_best_val": 18.81120684160714,
+    "test_ppl_at_best_val": 18.250855516053246,
+    "final_val_ppl": 18.81120684160714,
+    "final_test_ppl": 18.250855516053246,
+    "final_sharpness": 0.03125,
+    "final_grad_norm": 0.4875437021255493,
+    "forward_passes": 1757,
+    "backward_passes": 1757,
+    "forward_passes_per_step": 1.200136612021858,
+    "backward_passes_per_step": 1.200136612021858,
+    "total_train_flops": 6.284945544708096e+16
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "config": {
+    "sam": "erm",
+    "optimizer": "sgd",
+    "model": "mlp",
+    "dataset": "fashionmnist",
+    "seed": 0,
+    "epochs": 2,
+    "batch_size": 128,
+    "val_batch_size": 256,
+    "val_fraction": 0.1,
+    "warmup_epochs": 0,
+    "min_lr": 0.0,
+    "label_smoothing": 0.0,
+    "augment": true,
+    "download": false,
+    "log_sharpness": false,
+    "hessian_sharpness": false,
+    "device": "cuda",
+    "num_workers": 2,
+    "data_root": "./data",
+    "out_dir": "./results_supplementary/preflight",
+    "block_size": 1024,
+    "max_train_blocks": 0,
+    "max_eval_blocks": 0,
+    "pretrained": true,
+    "use_compile": false,
+    "deterministic": false,
+    "fp32_lm_loss": false,
+    "sam_hparams": {},
+    "optimizer_hparams": {}
+  },
+  "config_flat": {
+    "sam": "erm",
+    "optimizer": "sgd",
+    "model": "mlp",
+    "dataset": "fashionmnist",
+    "seed": 0,
+    "epochs": 2,
+    "batch_size": 128,
+    "val_batch_size": 256,
+    "val_fraction": 0.1,
+    "warmup_epochs": 0,
+    "min_lr": 0.0,
+    "label_smoothing": 0.0,
+    "augment": true,
+    "block_size": 1024,
+    "max_train_blocks": 0,
+    "max_eval_blocks": 0,
+    "pretrained": true,
+    "use_compile": false,
+    "log_sharpness": false,
+    "hessian_sharpness": false,
+    "deterministic": false,
+    "fp32_lm_loss": false
+  },
+  "metadata": {
+    "timestamp": "2026-11-17T03:14:44",
+    "framework_version": "0.1.0",
+    "code_version": {
+      "git_commit": null,
+      "git_dirty": null,
+      "source_sha256": "85c1a1b4ae84888e809380087f2a0d7bd1fbe29f905d72f9b2795a41b0f591a4"
+    },
+    "torch_version": "2.9.0+cu128",
+    "python_version": "3.11.11",
+    "platform": "Linux-4.18.0-553.182.1.el8_10.x86_64-x86_64-with-glibc2.35",
+    "device": "cuda",
+    "num_parameters": 4522,
+    "dataset_spec": {
+      "name": "fashionmnist",
+      "in_channels": 1,
+      "num_classes": 10,
+      "image_size": 28,
+      "mean": [
+        0.286
+      ],
+      "std": [
+        0.353
+      ],
+      "task": "classification",
+      "block_size": 0
+    },
+    "dataset_sizes": {
+      "train": 54000,
+      "val": 6000,
+      "test": 10000
+    },
+    "effective_optimizer_hparams": {
+      "lr": 0.1,
+      "momentum": 0.9,
+      "dampening": 0,
+      "weight_decay": 0.0,
+      "nesterov": false,
+      "maximize": false,
+      "foreach": null,
+      "differentiable": false,
+      "fused": null
+    },
+    "effective_optimizer_param_groups": [
+      {
+        "lr": 0.1,
+        "momentum": 0.9,
+        "dampening": 0,
+        "weight_decay": 0.0,
+        "nesterov": false,
+        "maximize": false,
+        "foreach": null,
+        "differentiable": false,
+        "fused": null
+      }
+    ],
+    "optimizer_param_group_sizes": [
+      {
+        "tensors": 4,
+        "parameters": 4522
+      }
+    ],
+    "effective_sam_hparams": {},
+    "effective_batch_size": 128,
+    "effective_val_batch_size": 256,
+    "flops_per_sample_forward": 8832.0,
+    "flops_per_sample_forward_backward": 19584.0,
+    "hardware": {
+      "platform": "Linux-4.18.0-553.182.1.el8_10.x86_64-x86_64-with-glibc2.35",
+      "machine": "x86_64",
+      "processor": "x86_64",
+      "python_version": "3.11.11",
+      "torch_version": "2.9.0+cu128",
+      "cuda_available": true,
+      "cpu": {
+        "model": "AMD EPYC 9334 32-Core Processor",
+        "logical_cores": 128,
+        "physical_cores": 64,
+        "max_freq_mhz": 3910.3
+      },
+      "memory": {
+        "total_gb": 811.3
+      },
+      "cuda_version": "12.8",
+      "cudnn_version": 91002,
+      "gpu": [
+        {
+          "index": 0,
+          "name": "NVIDIA H100",
+          "total_memory_gb": 99.95,
+          "compute_capability": "9.0",
+          "multiprocessors": 132
+        }
+      ]
+    },
+    "resource_usage": {
+      "system_memory_total_gb": 811.3,
+      "system_memory_used_gb": 62.87,
+      "system_memory_percent": 7.7,
+      "process_rss_gb": 1.389,
+      "process_peak_rss_gb": 1.389,
+      "gpu_mem_allocated_gb": 0.069,
+      "gpu_mem_reserved_gb": 0.071,
+      "gpu_peak_mem_allocated_gb": 0.07,
+      "gpu_peak_mem_reserved_gb": 0.071,
+      "gpu_mem_used_gb": 9.955,
+      "gpu_mem_total_gb": 99.95
+    },
+    "library_versions": {
+      "numpy": "1.26.4",
+      "scipy": "1.12.0",
+      "pandas": "2.0.3",
+      "torchvision": "0.24.0",
+      "transformers": "4.57.6",
+      "datasets": "4.8.4",
+      "tiktoken": "0.12.0",
+      "matplotlib": "3.8.3",
+      "psutil": "7.2.2"
+    },
+    "data_provenance": null,
+    "model_provenance": null
+  },
+  "history": [
+    {
+      "epoch": 0,
+      "lr": 0.1,
+      "train_loss": 0.8413745576187416,
+      "train_acc": 0.6827592592592593,
+      "val_loss": 0.6562857378323873,
+      "val_acc": 0.7505,
+      "test_loss": 0.6687018385887146,
+      "test_acc": 0.7469,
+      "train_seconds": 5.1616270542144775,
+      "samples_per_sec": 10461.817452678784,
+      "seconds": 6.548092365264893
+    },
+    {
+      "epoch": 1,
+      "lr": 0.05,
+      "train_loss": 0.6565503580481917,
+      "train_acc": 0.7530925925925926,
+      "val_loss": 0.5759672935803731,
+      "val_acc": 0.7821666666666667,
+      "test_loss": 0.5866730822086335,
+      "test_acc": 0.7831,
+      "train_seconds": 5.710761308670044,
+      "samples_per_sec": 9455.832082846384,
+      "seconds": 7.207875490188599
+    }
+  ],
+  "summary": {
+    "best_val_acc": 0.7821666666666667,
+    "best_epoch": 1,
+    "test_acc_at_best_val": 0.7831,
+    "final_train_loss": 0.6565503580481917,
+    "final_train_acc": 0.7530925925925926,
+    "final_val_acc": 0.7821666666666667,
+    "final_test_acc": 0.7831,
+    "diverged": false,
+    "epochs_completed": 2,
+    "total_seconds": 13.781450510025024,
+    "total_train_seconds": 10.872388362884521,
+    "num_parameters": 4522,
+    "base_lr": 0.1,
+    "forward_passes": 844,
+    "backward_passes": 844,
+    "forward_passes_per_step": 1.0,
+    "backward_passes_per_step": 1.0,
+    "total_train_flops": 2115072000.0
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "base_opt_hp": {
+    "lr": 0.00014733530030800002,
+    "weight_decay": 0.006446808129295
+  },
+  "opt_tuned": {
+    "adamw": {
+      "lr": 0.00014733530030800002,
+      "weight_decay": 0.006446808129295
+    },
+    "sgd": {
+      "lr": 0.002125084773311,
+      "weight_decay": 2.647151437999376e-05,
+      "momentum": 0.9
+    },
+    "soap": {
+      "lr": 0.00010263279305600001,
+      "betas": [
+        0.9,
+        0.9500000000000001
+      ],
+      "weight_decay": 0.011982844252776001,
+      "precondition_frequency": 1
+    },
+    "kl-soap": {
+      "lr": 0.00010263279305600001,
+      "weight_decay": 0.011982844252776001,
+      "precondition_frequency": 1,
+      "init_factor": 0.027871874395469003
+    },
+    "kl-shampoo": {
+      "lr": 0.000189897654309,
+      "weight_decay": 0.002991503999259,
+      "precondition_frequency": 5,
+      "init_factor": 0.01001204447145
+    }
+  },
+  "sam_tuned": {
+    "erm": {},
+    "sam": {
+      "rho": 0.007778523586068
+    },
+    "asam": {
+      "rho": 0.012999640170137002
+    },
+    "looksam": {
+      "rho": 0.103359159898254,
+      "alpha": 0.17298057251609802,
+      "k": 5
+    },
+    "msam": {
+      "rho": 0.08000735462135601,
+      "momentum": 0.8
+    },
+    "mesa": {
+      "reinforce": 0.15641116798884802,
+      "temperature": 5.0,
+      "ema_decay": 0.999,
+      "kl_start_epoch": 2
+    }
+  },
+  "superseded": [
+    {
+      "target": "optimizer",
+      "name": "sgd",
+      "superseded": {
+        "lr": 0.0014571113748990002,
+        "weight_decay": 0.046816218835101,
+        "momentum": 0.9
+      },
+      "selected": {
+        "lr": 0.002125084773311,
+        "weight_decay": 2.647151437999376e-05,
+        "momentum": 0.9
+      },
+      "moved": {
+        "opt_search": 6,
+        "headline": 54
+      },
+      "when": "2026-10-11 09:43:44"
+    }
+  ]
+}

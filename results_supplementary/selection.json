@@ -1,0 +1,447 @@
+{
+  "design": "supplementary",
+  "opt_tuned": {
+    "cnn/cifar10": {
+      "adamw": {
+        "lr": 0.029515219814474872,
+        "weight_decay": 3.5829684456959635e-05
+      },
+      "kl-shampoo": {
+        "init_factor": 0.07571170587488851,
+        "kernel_view": "matrix",
+        "lr": 0.03714666218134109,
+        "precondition_frequency": 20,
+        "weight_decay": 0.0006088024506678742
+      },
+      "kl-soap": {
+        "init_factor": 0.07571170587488851,
+        "kernel_view": "matrix",
+        "lr": 0.03714666218134109,
+        "precondition_frequency": 20,
+        "weight_decay": 0.0006088024506678742
+      },
+      "sgd": {
+        "lr": 0.43796825624690217,
+        "momentum": 0.9,
+        "weight_decay": 2.961785586444439e-05
+      },
+      "soap": {
+        "betas": [
+          0.95,
+          0.95
+        ],
+        "lr": 0.049942208979038956,
+        "precondition_frequency": 1,
+        "weight_decay": 0.00012021170999885855
+      }
+    },
+    "cnn/fashionmnist": {
+      "adamw": {
+        "lr": 0.029515219814474872,
+        "weight_decay": 3.5829684456959635e-05
+      },
+      "kl-shampoo": {
+        "init_factor": 0.07571170587488851,
+        "kernel_view": "matrix",
+        "lr": 0.03714666218134109,
+        "precondition_frequency": 20,
+        "weight_decay": 0.0006088024506678742
+      },
+      "kl-soap": {
+        "init_factor": 0.015562282672356986,
+        "kernel_view": "matrix",
+        "lr": 0.05808116069912072,
+        "precondition_frequency": 1,
+        "weight_decay": 0.00024177126113088948
+      },
+      "sgd": {
+        "lr": 0.05398050095388959,
+        "momentum": 0.99,
+        "weight_decay": 1.7882907142773326e-05
+      },
+      "soap": {
+        "betas": [
+          0.95,
+          0.95
+        ],
+        "lr": 0.07509196373302257,
+        "precondition_frequency": 5,
+        "weight_decay": 0.00131970251611831
+      }
+    },
+    "mlp/cifar10": {
+      "adamw": {
+        "lr": 0.0044348552319967635,
+        "weight_decay": 0.026358730194910394
+      },
+      "kl-shampoo": {
+        "init_factor": 0.23995047543987386,
+        "kernel_view": "matrix",
+        "lr": 0.007327323710060343,
+        "precondition_frequency": 5,
+        "weight_decay": 0.0004687048817072532
+      },
+      "kl-soap": {
+        "init_factor": 0.007952305359625225,
+        "kernel_view": "matrix",
+        "lr": 0.008866267492475315,
+        "precondition_frequency": 1,
+        "weight_decay": 6.488944775324261e-05
+      },
+      "sgd": {
+        "lr": 0.10100472029337618,
+        "momentum": 0.9,
+        "weight_decay": 0.00013857758113277067
+      },
+      "soap": {
+        "betas": [
+          0.95,
+          0.95
+        ],
+        "lr": 0.008587415617401617,
+        "precondition_frequency": 1,
+        "weight_decay": 0.023143668143095653
+      }
+    },
+    "mlp/fashionmnist": {
+      "adamw": {
+        "lr": 0.0080480596210916,
+        "weight_decay": 0.0008366745604266413
+      },
+      "kl-shampoo": {
+        "init_factor": 0.04053834386461759,
+        "kernel_view": "matrix",
+        "lr": 0.014021233562413317,
+        "precondition_frequency": 20,
+        "weight_decay": 2.4831674169769327e-05
+      },
+      "kl-soap": {
+        "init_factor": 0.023024577746125388,
+        "kernel_view": "matrix",
+        "lr": 0.01254844744021022,
+        "precondition_frequency": 2,
+        "weight_decay": 0.001201992069029446
+      },
+      "sgd": {
+        "lr": 0.10100472029337618,
+        "momentum": 0.9,
+        "weight_decay": 0.00013857758113277067
+      },
+      "soap": {
+        "betas": [
+          0.95,
+          0.95
+        ],
+        "lr": 0.007722854292710567,
+        "precondition_frequency": 5,
+        "weight_decay": 0.0023579317359849338
+      }
+    },
+    "resnet/cifar10": {
+      "adamw": {
+        "lr": 0.024430765309024622,
+        "weight_decay": 0.004560121842981879
+      },
+      "kl-shampoo": {
+        "init_factor": 0.0029106255551866896,
+        "kernel_view": "matrix",
+        "lr": 0.031931300151213954,
+        "precondition_frequency": 10,
+        "weight_decay": 4.738993180413613e-05
+      },
+      "kl-soap": {
+        "init_factor": 0.06156693018787886,
+        "kernel_view": "matrix",
+        "lr": 0.05532709896155927,
+        "precondition_frequency": 10,
+        "weight_decay": 0.011896108177096638
+      },
+      "sgd": {
+        "lr": 0.43796825624690217,
+        "momentum": 0.9,
+        "weight_decay": 2.961785586444439e-05
+      },
+      "soap": {
+        "betas": [
+          0.95,
+          0.95
+        ],
+        "lr": 0.019992582344653335,
+        "precondition_frequency": 10,
+        "weight_decay": 0.009486933514909509
+      }
+    },
+    "resnet/fashionmnist": {
+      "adamw": {
+        "lr": 0.029515219814474872,
+        "weight_decay": 3.5829684456959635e-05
+      },
+      "kl-shampoo": {
+        "init_factor": 0.0029106255551866896,
+        "kernel_view": "matrix",
+        "lr": 0.031931300151213954,
+        "precondition_frequency": 10,
+        "weight_decay": 4.738993180413613e-05
+      },
+      "kl-soap": {
+        "init_factor": 0.002339096168811228,
+        "kernel_view": "matrix",
+        "lr": 0.09132808420226021,
+        "precondition_frequency": 20,
+        "weight_decay": 0.0029269566606168994
+      },
+      "sgd": {
+        "lr": 0.43796825624690217,
+        "momentum": 0.9,
+        "weight_decay": 2.961785586444439e-05
+      },
+      "soap": {
+        "betas": [
+          0.95,
+          0.95
+        ],
+        "lr": 0.026389239920944635,
+        "precondition_frequency": 2,
+        "weight_decay": 0.005408962779522786
+      }
+    },
+    "vit/cifar10": {
+      "adamw": {
+        "lr": 0.007288589632092848,
+        "weight_decay": 0.0030175992391041208
+      },
+      "kl-shampoo": {
+        "init_factor": 0.003064134396648446,
+        "kernel_view": "matrix",
+        "lr": 0.0017392632298796017,
+        "precondition_frequency": 2,
+        "weight_decay": 0.00023379204960831496
+      },
+      "kl-soap": {
+        "init_factor": 0.009576999926374749,
+        "kernel_view": "matrix",
+        "lr": 0.0022855939261404523,
+        "precondition_frequency": 10,
+        "weight_decay": 0.001966144557713063
+      },
+      "sgd": {
+        "lr": 0.047581359163072844,
+        "momentum": 0.95,
+        "weight_decay": 0.00031458410641027303
+      },
+      "soap": {
+        "betas": [
+          0.95,
+          0.95
+        ],
+        "lr": 0.00209284856651762,
+        "precondition_frequency": 1,
+        "weight_decay": 0.0027748859563450296
+      }
+    },
+    "vit/fashionmnist": {
+      "adamw": {
+        "lr": 0.024430765309024622,
+        "weight_decay": 0.004560121842981879
+      },
+      "kl-shampoo": {
+        "init_factor": 0.7222207219436618,
+        "kernel_view": "matrix",
+        "lr": 0.022055233772111323,
+        "precondition_frequency": 2,
+        "weight_decay": 0.02747561960853443
+      },
+      "kl-soap": {
+        "init_factor": 0.0014978639404131366,
+        "kernel_view": "matrix",
+        "lr": 0.01647333973066745,
+        "precondition_frequency": 5,
+        "weight_decay": 0.00010109401065249197
+      },
+      "sgd": {
+        "lr": 0.047581359163072844,
+        "momentum": 0.95,
+        "weight_decay": 0.00031458410641027303
+      },
+      "soap": {
+        "betas": [
+          0.95,
+          0.95
+        ],
+        "lr": 0.019992582344653335,
+        "precondition_frequency": 10,
+        "weight_decay": 0.009486933514909509
+      }
+    }
+  },
+  "provenance": {
+    "opt_tuned": {
+      "complete": 2560,
+      "frozen": "2026-11-17 14:55:54",
+      "left_out": [],
+      "notes": [],
+      "rule": "highest mean validation accuracy over the search seeds, among the trials whose every seed is recorded; a trial with diverged seeds is selected only if every trial has at least as many",
+      "runs": 2560
+    },
+    "sam_tuned": {
+      "complete": 970,
+      "frozen": "2026-11-17 22:35:14",
+      "left_out": [],
+      "notes": [],
+      "rule": "highest mean validation accuracy over the search seeds, among the trials whose every seed is recorded; a trial with diverged seeds is selected only if every trial has at least as many",
+      "runs": 970
+    }
+  },
+  "sam_tuned": {
+    "adamw": {
+      "asam": {
+        "rho": 0.0015245715036194991
+      },
+      "erm": {},
+      "looksam": {
+        "alpha": 0.052201515063643456,
+        "k": 2,
+        "rho": 0.0028777387639015647
+      },
+      "mesa": {
+        "ema_decay": 0.99,
+        "kl_start_epoch": 0,
+        "reinforce": 0.0036784684464509576,
+        "temperature": 1.0
+      },
+      "msam": {
+        "momentum": 0.95,
+        "rho": 0.09082234550865324
+      },
+      "saf": {
+        "kl_start_epoch": 2,
+        "lookback": 2,
+        "reinforce": 0.023829303941396176,
+        "temperature": 1.0
+      },
+      "sam": {
+        "rho": 0.017805109259537412
+      }
+    },
+    "kl-shampoo": {
+      "asam": {
+        "rho": 0.0017129266896381801
+      },
+      "erm": {},
+      "looksam": {
+        "alpha": 0.052201515063643456,
+        "k": 2,
+        "rho": 0.0028777387639015647
+      },
+      "mesa": {
+        "ema_decay": 0.999,
+        "kl_start_epoch": 0,
+        "reinforce": 0.0018095018840455607,
+        "temperature": 2.0
+      },
+      "msam": {
+        "momentum": 0.95,
+        "rho": 0.037355017187266325
+      },
+      "saf": {
+        "kl_start_epoch": 5,
+        "lookback": 2,
+        "reinforce": 0.06170774083364393,
+        "temperature": 3.0
+      },
+      "sam": {
+        "rho": 0.009778303510697653
+      }
+    },
+    "kl-soap": {
+      "asam": {
+        "rho": 0.0017129266896381801
+      },
+      "erm": {},
+      "looksam": {
+        "alpha": 0.08156652222387492,
+        "k": 5,
+        "rho": 0.0332294731845708
+      },
+      "mesa": {
+        "ema_decay": 0.95,
+        "kl_start_epoch": 2,
+        "reinforce": 0.009802714004990646,
+        "temperature": 1.0
+      },
+      "msam": {
+        "momentum": 0.99,
+        "rho": 0.18330444766977633
+      },
+      "saf": {
+        "kl_start_epoch": 5,
+        "lookback": 5,
+        "reinforce": 0.21067785091003732,
+        "temperature": 1.0
+      },
+      "sam": {
+        "rho": 0.003917648893084236
+      }
+    },
+    "sgd": {
+      "asam": {
+        "rho": 0.0015245715036194991
+      },
+      "erm": {},
+      "looksam": {
+        "alpha": 0.052201515063643456,
+        "k": 2,
+        "rho": 0.0028777387639015647
+      },
+      "mesa": {
+        "ema_decay": 0.95,
+        "kl_start_epoch": 2,
+        "reinforce": 0.009802714004990646,
+        "temperature": 1.0
+      },
+      "msam": {
+        "momentum": 0.8,
+        "rho": 0.38903664619451994
+      },
+      "saf": {
+        "kl_start_epoch": 2,
+        "lookback": 2,
+        "reinforce": 0.023829303941396176,
+        "temperature": 1.0
+      },
+      "sam": {
+        "rho": 0.06929248149262138
+      }
+    },
+    "soap": {
+      "asam": {
+        "rho": 0.005385109341584613
+      },
+      "erm": {},
+      "looksam": {
+        "alpha": 0.08156652222387492,
+        "k": 5,
+        "rho": 0.0332294731845708
+      },
+      "mesa": {
+        "ema_decay": 0.995,
+        "kl_start_epoch": 2,
+        "reinforce": 0.06185882105009246,
+        "temperature": 5.0
+      },
+      "msam": {
+        "momentum": 0.99,
+        "rho": 0.05232490474041088
+      },
+      "saf": {
+        "kl_start_epoch": 5,
+        "lookback": 5,
+        "reinforce": 0.21067785091003732,
+        "temperature": 1.0
+      },
+      "sam": {
+        "rho": 0.001407795473806463
+      }
+    }
+  }
+}
