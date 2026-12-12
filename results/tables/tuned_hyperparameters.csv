@@ -1,0 +1,13 @@
+kind,name,hyperparameters
+optimizer,adamw,lr=0.010953035629187006; weight_decay=3.5829684456959635e-05
+optimizer,sgd,lr=0.10100472029337618; weight_decay=0.00013857758113277067; momentum=0.9
+optimizer,soap,"lr=0.01950120116854573; betas=[0.95, 0.95]; weight_decay=0.0010903188159656577; precondition_frequency=1"
+optimizer,kl-soap,lr=0.015076210377564028; weight_decay=0.06224407465682987; precondition_frequency=2; init_factor=0.05359204389408593
+optimizer,kl-shampoo,lr=0.009050931595809518; weight_decay=0.037949898729523396; precondition_frequency=2; init_factor=0.8049704970758738
+sam,erm,
+sam,sam,rho=0.003917648893084236
+sam,asam,rho=0.010261666700084883
+sam,looksam,rho=0.020231787022519612; alpha=0.14670661874115468; k=2
+sam,msam,rho=0.07583340856503372; momentum=0.9
+sam,saf,reinforce=0.03030262491211869; temperature=3.0; lookback=3; kl_start_epoch=5
+sam,mesa,reinforce=0.010358128034092083; temperature=5.0; kl_start_epoch=0; ema_decay=0.99

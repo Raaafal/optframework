@@ -1,0 +1,29 @@
+# data and results are generated, not source
+data/
+results/
+results_*/
+*.log
+_tmp_results/
+
+# transient verification helpers
+_scratch.py
+_dl.py
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+.reference/
+
+# not distributed (unlicensed upstream); created by `python -m optframework.fetch_kl`
+optframework/_kl.py
+
+# LaTeX build artifacts (manuscript sources and final PDF stay tracked)
+paper/*.aux
+paper/*.out
+paper/*.blg
+paper/*.spl
+paper/pass*.txt
+
+# build artifact from `pip install .`
+*.egg-info/

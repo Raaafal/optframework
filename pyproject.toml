@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "optframework"
+version = "0.1.0"
+description = "An open, equal-budget framework for composing sharpness-aware minimization with second-order optimizers"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Rafal Wolniak", email = "rafal.wolniak@gmail.com" }]
+keywords = [
+    "sharpness-aware minimization",
+    "second-order optimization",
+    "deep learning optimizers",
+    "benchmarking",
+    "reproducibility",
+    "hyperparameter optimization",
+]
+classifiers = [
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "torch>=2.1",
+    "torchvision>=0.16",
+    "numpy",
+    "scipy",
+    "pandas",
+    "matplotlib",
+    "psutil",
+]
+
+[project.optional-dependencies]
+# The language-model benchmark only.
+llm = ["transformers", "datasets", "tiktoken"]
+
+[project.urls]
+Repository = "https://github.com/Raaafal/optframework"
+
+[tool.setuptools]
+# `run.py` and `hpsearch.py` are top-level scripts, not part of the importable package.
+packages = ["optframework"]
+
+[tool.setuptools.package-data]
+# `_kl.py` is fetched at install time by `python -m optframework.fetch_kl` (its upstream
+# specifies no license, so it is never redistributed here); see THIRD_PARTY_NOTICES.md.
+optframework = ["py.typed"]
